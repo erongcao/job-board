@@ -1,8 +1,8 @@
 {
-  "scanned_at": "2026-11-29T10:03:31",
+  "scanned_at": "2026-11-29T19:52:18",
   "counts": {
     "Wellfound": 60,
-    "YC WAA": 35
+    "YC WAA": 34
   },
   "non_tech_dropped": 10,
   "jobs": [
@@ -13,8 +13,8 @@
       "salary": "$185k – $218k",
       "salary_num": 185000.0,
       "salary_unit": "year",
-      "age_days": 4,
-      "age_text": "4d",
+      "age_days": 5,
+      "age_text": "5d",
       "type": "experienced",
       "region": "USA",
       "track": "SWE",
@@ -189,8 +189,8 @@
       "salary": "$185k – $293k",
       "salary_num": 185000.0,
       "salary_unit": "year",
-      "age_days": 2,
-      "age_text": "2d",
+      "age_days": 3,
+      "age_text": "3d",
       "type": "experienced",
       "region": "USA",
       "track": "SWE",
@@ -477,8 +477,8 @@
       "salary": "$210k – $280k",
       "salary_num": 210000.0,
       "salary_unit": "year",
-      "age_days": 5,
-      "age_text": "5d",
+      "age_days": 6,
+      "age_text": "6d",
       "type": "experienced",
       "region": "USA",
       "track": "SWE",
@@ -493,8 +493,8 @@
       "salary": "$170k – $250k",
       "salary_num": 170000.0,
       "salary_unit": "year",
-      "age_days": 5,
-      "age_text": "5d",
+      "age_days": 6,
+      "age_text": "6d",
       "type": "experienced",
       "region": "USA",
       "track": "SWE",
@@ -845,8 +845,8 @@
       "salary": "$250k – $300k",
       "salary_num": 250000.0,
       "salary_unit": "year",
-      "age_days": 4,
-      "age_text": "4d",
+      "age_days": 5,
+      "age_text": "5d",
       "type": "experienced",
       "region": "USA",
       "track": "SWE",
@@ -872,8 +872,8 @@
     },
     {
       "company": "Instawork",
-      "position": "Staff Software Engineer",
-      "location": "San Francisco, California, United States / Remote (US)",
+      "position": "Platform Engineer - E3",
+      "location": "Bengaluru, KA, IN / Bengaluru, Karnataka, IN",
       "salary": null,
       "salary_num": null,
       "salary_unit": null,
@@ -884,12 +884,12 @@
       "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/69058"
+      "url": "https://www.workatastartup.com/jobs/111917"
     },
     {
       "company": "Instawork",
-      "position": "Staff / Principal ML Engineer",
-      "location": "San Francisco, California, United States / Remote (US)",
+      "position": "Head of Quality Assurance - Instawork Robotics Labs",
+      "location": "Bengaluru, KA, IN / Bengaluru, Karnataka, IN",
       "salary": null,
       "salary_num": null,
       "salary_unit": null,
@@ -897,10 +897,10 @@
       "age_text": null,
       "type": "experienced",
       "region": "USA",
-      "track": "AI",
+      "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/72351"
+      "url": "https://www.workatastartup.com/jobs/107100"
     },
     {
       "company": "GiveCampus",
@@ -933,6 +933,22 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/60110"
+    },
+    {
+      "company": "Render",
+      "position": "Founding Engineer",
+      "location": "San Francisco, CA, US",
+      "salary": "$120K - $240K",
+      "salary_num": 120000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "AI",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/125701"
     },
     {
       "company": "Volaren",
@@ -1000,9 +1016,9 @@
     },
     {
       "company": "Neuromorphic",
-      "position": "Robotics Hardware Intern (Winter, Dec 15th - January 15th)",
+      "position": "Robotics Learning Intern",
       "location": "San Francisco, CA",
-      "salary": "$6K - $9K / monthly",
+      "salary": "$6K - $9K",
       "salary_num": 6000.0,
       "salary_unit": "year",
       "age_days": null,
@@ -1012,7 +1028,7 @@
       "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/124424"
+      "url": "https://www.workatastartup.com/jobs/123106"
     },
     {
       "company": "LATO",
@@ -1032,10 +1048,26 @@
     },
     {
       "company": "Rational",
-      "position": "Applied AI",
+      "position": "Software Engineering Intern",
       "location": "San Francisco, CA, US",
-      "salary": "$120K - $200K",
-      "salary_num": 120000.0,
+      "salary": "$8K - $12K / monthly",
+      "salary_num": 8000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "intern",
+      "region": "USA",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/106942"
+    },
+    {
+      "company": "Rational",
+      "position": "Machine Learning Researcher",
+      "location": "San Francisco, CA, US",
+      "salary": "$150K - $200K",
+      "salary_num": 150000.0,
       "salary_unit": "year",
       "age_days": null,
       "age_text": null,
@@ -1044,15 +1076,15 @@
       "track": "AI",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/106944"
+      "url": "https://www.workatastartup.com/jobs/106941"
     },
     {
-      "company": "Rational",
-      "position": "Forward-Deployed Engineer",
-      "location": "San Francisco, CA, US",
-      "salary": "$120K - $200K",
-      "salary_num": 120000.0,
-      "salary_unit": "year",
+      "company": "Aktoria Robotics",
+      "position": "Robotics Field Engineer",
+      "location": "Noida, UP, IN / Noida, Uttar Pradesh, IN, ₹1M - ₹1.6M INR",
+      "salary": null,
+      "salary_num": null,
+      "salary_unit": null,
       "age_days": null,
       "age_text": null,
       "type": "experienced",
@@ -1060,7 +1092,7 @@
       "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/106940"
+      "url": "https://www.workatastartup.com/jobs/118748"
     },
     {
       "company": "Aktoria Robotics",
@@ -1079,25 +1111,9 @@
       "url": "https://www.workatastartup.com/jobs/120992"
     },
     {
-      "company": "Aktoria Robotics",
-      "position": "Data Infrastructure Engineer",
-      "location": "Noida, UP, IN / Noida, Uttar Pradesh, IN, ₹2M - ₹4M INR",
-      "salary": null,
-      "salary_num": null,
-      "salary_unit": null,
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/118749"
-    },
-    {
       "company": "Ooak Data",
-      "position": "Data engineer senior",
-      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €65K - €95K EUR",
+      "position": "Senior DevOps Engineer",
+      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €65 - €95 EUR",
       "salary": null,
       "salary_num": null,
       "salary_unit": null,
@@ -1108,12 +1124,12 @@
       "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/99221"
+      "url": "https://www.workatastartup.com/jobs/123830"
     },
     {
       "company": "Ooak Data",
-      "position": "Head of Engineering",
-      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €100K - €130K EUR",
+      "position": "Lead SWE",
+      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €80K - €100K EUR",
       "salary": null,
       "salary_num": null,
       "salary_unit": null,
@@ -1124,7 +1140,7 @@
       "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/112051"
+      "url": "https://www.workatastartup.com/jobs/118682"
     },
     {
       "company": "COACH",
@@ -1256,22 +1272,6 @@
     },
     {
       "company": "Limrun",
-      "position": "Founding Engineer",
-      "location": "Istanbul, İstanbul, TR",
-      "salary": "$75K - $180K",
-      "salary_num": 75000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/114326"
-    },
-    {
-      "company": "Limrun",
       "position": "Developer Relations Engineer",
       "location": "San Francisco, CA, US",
       "salary": "$165K - $175K",
@@ -1287,36 +1287,20 @@
       "url": "https://www.workatastartup.com/jobs/116542"
     },
     {
-      "company": "Rudus",
-      "position": "Forward Deployed Engineer",
-      "location": "San Francisco, CA, US / New York, NY, US",
-      "salary": "$140K - $160K",
-      "salary_num": 140000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "AI",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/98126"
-    },
-    {
-      "company": "Rudus",
+      "company": "Limrun",
       "position": "Founding Engineer",
-      "location": "San Francisco, CA, US / New York, NY, US",
-      "salary": "$140K - $160K",
-      "salary_num": 140000.0,
+      "location": "Istanbul, İstanbul, TR",
+      "salary": "$75K - $180K",
+      "salary_num": 75000.0,
       "salary_unit": "year",
       "age_days": null,
       "age_text": null,
       "type": "experienced",
       "region": "USA",
-      "track": "AI",
+      "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/98125"
+      "url": "https://www.workatastartup.com/jobs/114326"
     },
     {
       "company": "",
@@ -1335,12 +1319,12 @@
       "url": "https://www.workatastartup.com/jobs/110499"
     },
     {
-      "company": "Pennant",
-      "position": "Founding Engineer, Data & AI",
-      "location": "New York, NY, US",
-      "salary": "$150K - $250K",
-      "salary_num": 150000.0,
-      "salary_unit": "year",
+      "company": "Encord",
+      "position": "Senior Engineer, High Performance Data Systems",
+      "location": "London",
+      "salary": null,
+      "salary_num": null,
+      "salary_unit": null,
       "age_days": null,
       "age_text": null,
       "type": "experienced",
@@ -1348,23 +1332,23 @@
       "track": "AI",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/111752"
+      "url": "https://www.workatastartup.com/jobs/125756"
     },
     {
-      "company": "Revyl",
-      "position": "Staff Infrastructure Engineer — Device Cloud",
-      "location": "San Francisco, CA, US / Remote (US)",
-      "salary": "$150K - $250K",
-      "salary_num": 150000.0,
-      "salary_unit": "year",
+      "company": "SigNoz",
+      "position": "Growth Engineer, Open Source",
+      "location": "India / Remote (US)",
+      "salary": null,
+      "salary_num": null,
+      "salary_unit": null,
       "age_days": null,
       "age_text": null,
       "type": "experienced",
-      "region": "USA",
+      "region": "INTL",
       "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/105186"
+      "url": "https://www.workatastartup.com/jobs/125754"
     }
   ]
 }
