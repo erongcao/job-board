@@ -120,7 +120,10 @@ def is_row(line):
 # NEW_GRAD_USA.md，导致它被当成正式技术岗（它被归为"正式"是因为我的分类逻辑
 # 对"不匹配关键词"的岗位默认继承文件类型）。
 # 这里用精确词组排除，刻意不匹配 "Robotics Data Collection" 这类真实实习标题。
-NOISE_POSITION_RE = re.compile(r"recording\s+videos?\b", re.I)
+# 注意：上游改过措辞——早先是 "Earn $70 Recording Videos at Home for AI"，
+# 后来变成 "Record Videos at Home for AI - $70 One-Time Task"，
+# 所以用 record\w* 覆盖 record / recording / recorded 三种写法。
+NOISE_POSITION_RE = re.compile(r"record\w*\s+videos?\b", re.I)
 NOISE_HITS = []
 
 INTERN_KW = ["intern", "co-op", "coop", "internship", "trainee", "practicum", "工作实习"]
