@@ -448,10 +448,14 @@ def main():
             "ai": sum(1 for j in core if j["track"] == "AI"),
             "usa": sum(1 for j in core if j["region"] == "USA"),
             "intl": sum(1 for j in core if j["region"] == "INTL"),
-            # 「今日新增」按 first_seen 统计，而不是按"本次扫描没见过的条数"：
-            # 同一天重跑（本地兜底 + Actions，或多次手动触发）时口径保持一致，
-            # 不会因为第二次跑就塌成个位数。
-            "new_today": sum(1 for j in uniq if j.get("first_seen") == today_str),
+            # 「今日新增」按上游自带的发布日（age_days == 0）统计。
+            # 不用 first_seen：那个口径是"我们第一次刷到它"，会随扫描频率失真——
+            # 云端一天跑好几轮时，一批岗位在同一天被一次性认领，看板上就塌成个位数，
+            # 而市场当天实际新投放远不止（12-10 实测：first_seen 口径 1 条，
+            # 上游发布日口径 134 条）。
+            "new_today": sum(1 for j in uniq if j.get("age_days") == 0),
+            # 保留采集口径（我们第一次刷到）作对照，不在看板上展示
+            "new_first_seen": sum(1 for j in uniq if j.get("first_seen") == today_str),
             "dedup_removed": dup,
             "total_all": len(uniq),
             "startup_total": len(startup_jobs),
@@ -485,7 +489,8 @@ def main():
     print("  总计 %d 条（去重 %d）" % (s["total"], s["dedup_removed"]))
     print("  实习 %d / 正式 %d" % (s["intern"], s["grad"]))
     print("  SWE %d / AI %d ｜ 美国 %d / 国际 %d" % (s["swe"], s["ai"], s["usa"], s["intl"]))
-    print("  今日新增 %d 条" % s["new_today"])
+    print("  今日新增 %d 条（上游发布日口径；采集口径首次见到 %d 条）"
+          % (s["new_today"], s["new_first_seen"]))
     if NOISE_HITS:
         print("  已剔除采集类零工 %d 条（%s 等）"
               % (len(NOISE_HITS), NOISE_HITS[0][0]))

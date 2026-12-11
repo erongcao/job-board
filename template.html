@@ -138,11 +138,14 @@ function fmtSalary(j){
 function ageCell(j){
   if(j.age_days == null) return j.age_text || '—';
   let s = j.age_days + ' 天前';
-  if(j.first_seen === DATA.scan_date) s += '<span class="newdot">● 新增</span>';
+  // 「● 新增」按上游发布日期判定（age=0），不是按"我们第一次刷到它"。
+  // 后者随扫描频率失真：云端一天跑好几轮时，同一批岗位在同一天被一次性认领，
+  // 标记会塌成个位数，而当天市场实际新投出来的远不止。
+  if(j.age_days === 0) s += '<span class="newdot">● 新增</span>';
   return s;
 }
 
-document.getElementById('scanAt').textContent = '最近扫描：' + DATA.scanned_at + ' ｜ 新增 ' + S.new_today + ' 条';
+document.getElementById('scanAt').textContent = '最近扫描：' + DATA.scanned_at + ' ｜ 今日新增 ' + S.new_today + ' 条';
 document.getElementById('src').innerHTML = DATA.sources.map(s =>
   '<a href="'+s.url+'" target="_blank" rel="noopener">'+s.name+'</a> — '+s.title).join('<br>')
   + '<br><a href="https://wellfound.com/jobs" target="_blank" rel="noopener">Wellfound</a> — 创业公司岗位（含薪资）'
@@ -151,10 +154,11 @@ document.getElementById('src').innerHTML = DATA.sources.map(s =>
 
 document.getElementById('stats').innerHTML = [
   ['2027 总岗位', S.total], ['实习', S.intern], ['正式工作', S.grad],
-  ['SWE', S.swe], ['AI / ML', S.ai], ['美国', S.usa], ['国际', S.intl], ['今日新增', S.new_today],
+  ['SWE', S.swe], ['AI / ML', S.ai], ['美国', S.usa], ['国际', S.intl],
+  ['今日新增', S.new_today, '按上游自带发布日期统计（age=0），即今天新投出来的岗位'],
   ['创业渠道', S.startup_total || 0],
   ['有 H-1B 记录', S.visa_yes || 0], ['无 H-1B 记录', S.visa_no || 0]
-].map(([k,v]) => '<div class="stat"><b>'+v+'</b><span>'+k+'</span></div>').join('');
+].map(([k,v,t]) => '<div class="stat" title="'+esc(t||'')+'"><b>'+v+'</b><span>'+k+'</span></div>').join('');
 
 document.getElementById('c-intern').textContent = S.intern;
 document.getElementById('c-grad').textContent = S.grad;
