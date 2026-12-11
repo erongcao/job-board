@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-11T19:30:35",
+  "scanned_at": "2026-12-11T20:21:11",
   "counts": {
     "Wellfound": 60,
     "YC WAA": 29
@@ -824,22 +824,6 @@
     },
     {
       "company": "Mason",
-      "position": "Full Stack Software Engineer",
-      "location": "Seattle, WA",
-      "salary": null,
-      "salary_num": null,
-      "salary_unit": null,
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/30657"
-    },
-    {
-      "company": "Mason",
       "position": "Software Engineer - Backend",
       "location": "Seattle, WA",
       "salary": "$80K - $140K",
@@ -855,8 +839,24 @@
       "url": "https://www.workatastartup.com/jobs/13302"
     },
     {
+      "company": "Mason",
+      "position": "Full Stack Software Engineer",
+      "location": "Seattle, WA",
+      "salary": null,
+      "salary_num": null,
+      "salary_unit": null,
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/30657"
+    },
+    {
       "company": "Instawork",
-      "position": "Senior Mechanical Engineer - Robotics Hardware",
+      "position": "Senior Software Engineer - E4 - Instawork Robotics",
       "location": "Bengaluru, KA, IN / Bengaluru, Karnataka, IN",
       "salary": null,
       "salary_num": null,
@@ -868,15 +868,15 @@
       "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/107099"
+      "url": "https://www.workatastartup.com/jobs/95532"
     },
     {
       "company": "Instawork",
-      "position": "Robotics Data Engineer Consultant",
-      "location": "San Francisco, CA, US / Remote (US)",
-      "salary": "$50 - $300 / hourly",
-      "salary_num": 50.0,
-      "salary_unit": "year",
+      "position": "Senior Software Engineer - E3 - Instawork Robotics",
+      "location": "Bengaluru, KA, IN / Bengaluru, Karnataka, IN",
+      "salary": null,
+      "salary_num": null,
+      "salary_unit": null,
       "age_days": null,
       "age_text": null,
       "type": "experienced",
@@ -884,7 +884,7 @@
       "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/81975"
+      "url": "https://www.workatastartup.com/jobs/95530"
     },
     {
       "company": "Ironclad",
@@ -936,22 +936,6 @@
     },
     {
       "company": "Verdun",
-      "position": "Founding Computer Vision Engineer",
-      "location": "Santa Monica, CA, US",
-      "salary": "$170K - $230K",
-      "salary_num": 170000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "AI",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/126272"
-    },
-    {
-      "company": "Verdun",
       "position": "Backend Engineer",
       "location": "Santa Monica, CA, US",
       "salary": "$150K - $175K",
@@ -965,6 +949,22 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/128648"
+    },
+    {
+      "company": "Verdun",
+      "position": "Founding Computer Vision Engineer",
+      "location": "Santa Monica, CA, US",
+      "salary": "$170K - $230K",
+      "salary_num": 170000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "AI",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/126272"
     },
     {
       "company": "Edviro",
@@ -1016,6 +1016,22 @@
     },
     {
       "company": "Neuromorphic",
+      "position": "Robotics Hardware Intern (Winter, Dec 15th - January 15th)",
+      "location": "San Francisco, CA",
+      "salary": "$6K - $9K / monthly",
+      "salary_num": 6000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "intern",
+      "region": "USA",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/124424"
+    },
+    {
+      "company": "Neuromorphic",
       "position": "Robotics Learning Intern",
       "location": "San Francisco, CA",
       "salary": "$6K - $9K",
@@ -1029,22 +1045,6 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/123106"
-    },
-    {
-      "company": "Neuromorphic",
-      "position": "Robotics Hardware Engineer (Member of Technical Staff) - San Francisco",
-      "location": "San Francisco, CA",
-      "salary": "$150K - $200K",
-      "salary_num": 150000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/123108"
     },
     {
       "company": "LATO",
@@ -1064,6 +1064,22 @@
     },
     {
       "company": "Rational",
+      "position": "Forward-Deployed Engineer",
+      "location": "San Francisco, CA, US",
+      "salary": "$120K - $200K",
+      "salary_num": 120000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/106940"
+    },
+    {
+      "company": "Rational",
       "position": "Software Engineering Intern",
       "location": "San Francisco, CA, US",
       "salary": "$8K - $12K / monthly",
@@ -1077,38 +1093,6 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/106942"
-    },
-    {
-      "company": "Rational",
-      "position": "Machine Learning Researcher",
-      "location": "San Francisco, CA, US",
-      "salary": "$150K - $200K",
-      "salary_num": 150000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "AI",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/106941"
-    },
-    {
-      "company": "Aktoria Robotics",
-      "position": "Robotics Field Engineer",
-      "location": "Noida, UP, IN / Noida, Uttar Pradesh, IN, ₹1M - ₹1.6M INR",
-      "salary": null,
-      "salary_num": null,
-      "salary_unit": null,
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/118748"
     },
     {
       "company": "Aktoria Robotics",
@@ -1127,9 +1111,25 @@
       "url": "https://www.workatastartup.com/jobs/118749"
     },
     {
+      "company": "Aktoria Robotics",
+      "position": "Robotics Field Engineer",
+      "location": "Noida, UP, IN / Noida, Uttar Pradesh, IN, ₹1M - ₹1.6M INR",
+      "salary": null,
+      "salary_num": null,
+      "salary_unit": null,
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/118748"
+    },
+    {
       "company": "Ooak Data",
-      "position": "Lead ML Engineer",
-      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €90K - €120K EUR",
+      "position": "Data engineer senior",
+      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €65K - €95K EUR",
       "salary": null,
       "salary_num": null,
       "salary_unit": null,
@@ -1137,10 +1137,10 @@
       "age_text": null,
       "type": "experienced",
       "region": "INTL",
-      "track": "AI",
+      "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/120399"
+      "url": "https://www.workatastartup.com/jobs/99221"
     },
     {
       "company": "Ooak Data",
