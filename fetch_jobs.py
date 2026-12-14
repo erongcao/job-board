@@ -448,14 +448,16 @@ def main():
             "ai": sum(1 for j in core if j["track"] == "AI"),
             "usa": sum(1 for j in core if j["region"] == "USA"),
             "intl": sum(1 for j in core if j["region"] == "INTL"),
-            # 「今日新增」按上游自带的发布日（age_days == 0）统计。
-            # 不用 first_seen：那个口径是"我们第一次刷到它"，会随扫描频率失真——
-            # 云端一天跑好几轮时，一批岗位在同一天被一次性认领，看板上就塌成个位数，
-            # 而市场当天实际新投放远不止（12-10 实测：first_seen 口径 1 条，
-            # 上游发布日口径 134 条）。
-            "new_today": sum(1 for j in uniq if j.get("age_days") == 0),
-            # 保留采集口径（我们第一次刷到）作对照，不在看板上展示
-            "new_first_seen": sum(1 for j in uniq if j.get("first_seen") == today_str),
+            # 「今日新增」= 今天第一次出现在本看板上的岗位（first_seen == 扫描日）。
+            # 口径变更 12-14：原先按上游 age_days == 0，实测有两处失真——
+            # ① 上游清单一天可能只刷新一次，age=0 那一批会连日原样重复
+            #    （12-13 的 8 条到 12-14 仍是同 8 条，首次见到日期全是 12-13）；
+            # ② 上游会把老岗位重新标 0d（12-12 那批 66 条里 58 条我们 12-11 就见过了）。
+            # 现在按"我们第一次刷到"统计：每天不重复、口径可解释。
+            # 代价：只反映"我们今天新看到"的，上游当天稍晚投放的岗位会算到次日。
+            "new_today": sum(1 for j in uniq if j.get("first_seen") == today_str),
+            # 保留上游 age=0 口径作对照，不在看板上展示
+            "new_age0": sum(1 for j in uniq if j.get("age_days") == 0),
             "dedup_removed": dup,
             "total_all": len(uniq),
             "startup_total": len(startup_jobs),
@@ -489,8 +491,8 @@ def main():
     print("  总计 %d 条（去重 %d）" % (s["total"], s["dedup_removed"]))
     print("  实习 %d / 正式 %d" % (s["intern"], s["grad"]))
     print("  SWE %d / AI %d ｜ 美国 %d / 国际 %d" % (s["swe"], s["ai"], s["usa"], s["intl"]))
-    print("  今日新增 %d 条（上游发布日口径；采集口径首次见到 %d 条）"
-          % (s["new_today"], s["new_first_seen"]))
+    print("  今日新增 %d 条（今天第一次刷到；上游标 0d %d 条）"
+          % (s["new_today"], s["new_age0"]))
     if NOISE_HITS:
         print("  已剔除采集类零工 %d 条（%s 等）"
               % (len(NOISE_HITS), NOISE_HITS[0][0]))

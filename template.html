@@ -136,16 +136,17 @@ function fmtSalary(j){
   return j.salary;
 }
 function ageCell(j){
-  if(j.age_days == null) return j.age_text || '—';
-  let s = j.age_days + ' 天前';
-  // 「● 新增」按上游发布日期判定（age=0），不是按"我们第一次刷到它"。
-  // 后者随扫描频率失真：云端一天跑好几轮时，同一批岗位在同一天被一次性认领，
-  // 标记会塌成个位数，而当天市场实际新投出来的远不止。
-  if(j.age_days === 0) s += '<span class="newdot">● 新增</span>';
+  // 上游没给发布天数时（YC 渠道等）显示 '—'，但「● 新增」标记照常给：
+  // 12-14 口径改为按 first_seen 判定后，不少新增岗位恰好没有 age 字段。
+  let s = j.age_days == null ? (j.age_text || '—') : (j.age_days + ' 天前');
+  // 「● 新增」按"我们第一次刷到它"判定（first_seen == 扫描日）。
+  // 12-14 口径变更：原先按上游 age==0，但上游清单一天可能只刷一次，
+  // age=0 那一批会连日原样重复，也会把老岗位重新标 0d（详见 README）。
+  if(j.first_seen === DATA.scan_date) s += '<span class="newdot">● 新增</span>';
   return s;
 }
 
-document.getElementById('scanAt').textContent = '最近扫描：' + DATA.scanned_at + ' ｜ 今日新增 ' + S.new_today + ' 条';
+document.getElementById('scanAt').textContent = '最近扫描：' + DATA.scanned_at + ' ｜ 今日新增 ' + S.new_today + ' 条（首次刷到）';
 document.getElementById('src').innerHTML = DATA.sources.map(s =>
   '<a href="'+s.url+'" target="_blank" rel="noopener">'+s.name+'</a> — '+s.title).join('<br>')
   + '<br><a href="https://wellfound.com/jobs" target="_blank" rel="noopener">Wellfound</a> — 创业公司岗位（含薪资）'
@@ -155,7 +156,7 @@ document.getElementById('src').innerHTML = DATA.sources.map(s =>
 document.getElementById('stats').innerHTML = [
   ['2027 总岗位', S.total], ['实习', S.intern], ['正式工作', S.grad],
   ['SWE', S.swe], ['AI / ML', S.ai], ['美国', S.usa], ['国际', S.intl],
-  ['今日新增', S.new_today, '按上游自带发布日期统计（age=0），即今天新投出来的岗位'],
+  ['今日新增', S.new_today, '今天第一次出现在本看板上的岗位（此前从未见过）；不是"上游今天新投放"'],
   ['创业渠道', S.startup_total || 0],
   ['有 H-1B 记录', S.visa_yes || 0], ['无 H-1B 记录', S.visa_no || 0]
 ].map(([k,v,t]) => '<div class="stat" title="'+esc(t||'')+'"><b>'+v+'</b><span>'+k+'</span></div>').join('');
