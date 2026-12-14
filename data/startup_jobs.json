@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-14T08:51:32",
+  "scanned_at": "2026-12-14T15:07:15",
   "counts": {
     "Wellfound": 58,
     "YC WAA": 29
@@ -365,8 +365,8 @@
       "salary": "$171k – $210k",
       "salary_num": 171000.0,
       "salary_unit": "year",
-      "age_days": 1,
-      "age_text": "1d",
+      "age_days": 2,
+      "age_text": "2d",
       "type": "experienced",
       "region": "USA",
       "track": "SWE",
@@ -509,8 +509,8 @@
       "salary": "$110k – $150k",
       "salary_num": 110000.0,
       "salary_unit": "year",
-      "age_days": 1,
-      "age_text": "1d",
+      "age_days": 2,
+      "age_text": "2d",
       "type": "experienced",
       "region": "USA",
       "track": "SWE",
@@ -856,22 +856,6 @@
     },
     {
       "company": "Verdun",
-      "position": "Backend Engineer",
-      "location": "Santa Monica, CA, US",
-      "salary": "$150K - $175K",
-      "salary_num": 150000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/128648"
-    },
-    {
-      "company": "Verdun",
       "position": "Founding Computer Vision Engineer",
       "location": "Santa Monica, CA, US",
       "salary": "$170K - $230K",
@@ -885,6 +869,22 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/126272"
+    },
+    {
+      "company": "Verdun",
+      "position": "Backend Engineer",
+      "location": "Santa Monica, CA, US",
+      "salary": "$150K - $175K",
+      "salary_num": 150000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/128648"
     },
     {
       "company": "Edviro",
@@ -936,6 +936,22 @@
     },
     {
       "company": "Neuromorphic",
+      "position": "Robotics Software Engineer (Member of Technical Staff) - San Francisco",
+      "location": "San Francisco, CA",
+      "salary": "$150K - $200K",
+      "salary_num": 150000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/123107"
+    },
+    {
+      "company": "Neuromorphic",
       "position": "Robotics Hardware Engineer (Member of Technical Staff) - San Francisco",
       "location": "San Francisco, CA",
       "salary": "$150K - $200K",
@@ -949,22 +965,6 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/123108"
-    },
-    {
-      "company": "Neuromorphic",
-      "position": "Robotics Learning Intern",
-      "location": "San Francisco, CA",
-      "salary": "$6K - $9K",
-      "salary_num": 6000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "intern",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/123106"
     },
     {
       "company": "LATO",
@@ -984,22 +984,6 @@
     },
     {
       "company": "Rational",
-      "position": "Applied AI",
-      "location": "San Francisco, CA, US",
-      "salary": "$120K - $200K",
-      "salary_num": 120000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "AI",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/106944"
-    },
-    {
-      "company": "Rational",
       "position": "Software Engineering Intern",
       "location": "San Francisco, CA, US",
       "salary": "$8K - $12K / monthly",
@@ -1013,6 +997,22 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/106942"
+    },
+    {
+      "company": "Rational",
+      "position": "Machine Learning Researcher",
+      "location": "San Francisco, CA, US",
+      "salary": "$150K - $200K",
+      "salary_num": 150000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "AI",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/106941"
     },
     {
       "company": "Aktoria Robotics",
@@ -1032,8 +1032,8 @@
     },
     {
       "company": "Aktoria Robotics",
-      "position": "Founding Engineer, Founder's Office",
-      "location": "DL, IN / Delhi, IN, ₹1.5M - ₹3M INR",
+      "position": "Robotics Field Engineer",
+      "location": "Noida, UP, IN / Noida, Uttar Pradesh, IN, ₹1M - ₹1.6M INR",
       "salary": null,
       "salary_num": null,
       "salary_unit": null,
@@ -1044,11 +1044,27 @@
       "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/120992"
+      "url": "https://www.workatastartup.com/jobs/118748"
     },
     {
       "company": "Ooak Data",
-      "position": "Data engineer senior",
+      "position": "Lead ML Engineer",
+      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €90K - €120K EUR",
+      "salary": null,
+      "salary_num": null,
+      "salary_unit": null,
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "INTL",
+      "track": "AI",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/120399"
+    },
+    {
+      "company": "Ooak Data",
+      "position": "Software Engineer Senior",
       "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €65K - €95K EUR",
       "salary": null,
       "salary_num": null,
@@ -1060,23 +1076,7 @@
       "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/99221"
-    },
-    {
-      "company": "Ooak Data",
-      "position": "Senior DevOps Engineer",
-      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €65 - €95 EUR",
-      "salary": null,
-      "salary_num": null,
-      "salary_unit": null,
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "INTL",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/123830"
+      "url": "https://www.workatastartup.com/jobs/99220"
     },
     {
       "company": "COACH",
