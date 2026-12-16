@@ -1,8 +1,8 @@
 {
-  "scanned_at": "2026-12-16T10:04:58",
+  "scanned_at": "2026-12-16T16:30:48",
   "counts": {
     "Wellfound": 57,
-    "YC WAA": 29
+    "YC WAA": 30
   },
   "non_tech_dropped": 12,
   "jobs": [
@@ -285,8 +285,8 @@
       "salary": "$180k – $230k",
       "salary_num": 180000.0,
       "salary_unit": "year",
-      "age_days": 0,
-      "age_text": "0d",
+      "age_days": 1,
+      "age_text": "1d",
       "type": "experienced",
       "region": "USA",
       "track": "SWE",
@@ -791,22 +791,6 @@
       "url": "https://www.workatastartup.com/jobs/60110"
     },
     {
-      "company": "Render",
-      "position": "Founding Engineer",
-      "location": "San Francisco, CA, US",
-      "salary": "$120K - $240K",
-      "salary_num": 120000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "AI",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/125701"
-    },
-    {
       "company": "Volaren",
       "position": "Software Engineer",
       "location": "San Francisco, CA, US / Remote (US)",
@@ -904,22 +888,6 @@
     },
     {
       "company": "Neuromorphic",
-      "position": "Robotics Learning Intern",
-      "location": "San Francisco, CA",
-      "salary": "$6K - $9K",
-      "salary_num": 6000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "intern",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/123106"
-    },
-    {
-      "company": "Neuromorphic",
       "position": "Robotics Hardware Intern (Winter, Dec 15th - January 15th)",
       "location": "San Francisco, CA",
       "salary": "$6K - $9K / monthly",
@@ -933,6 +901,22 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/124424"
+    },
+    {
+      "company": "Neuromorphic",
+      "position": "Robotics Software Engineer (Member of Technical Staff) - San Francisco",
+      "location": "San Francisco, CA",
+      "salary": "$150K - $200K",
+      "salary_num": 150000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/123107"
     },
     {
       "company": "LATO",
@@ -968,35 +952,19 @@
     },
     {
       "company": "Rational",
-      "position": "Software Engineering Intern",
+      "position": "Applied AI",
       "location": "San Francisco, CA, US",
-      "salary": "$8K - $12K / monthly",
-      "salary_num": 8000.0,
+      "salary": "$120K - $200K",
+      "salary_num": 120000.0,
       "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "intern",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/106942"
-    },
-    {
-      "company": "Aktoria Robotics",
-      "position": "Founding Engineer, Founder's Office",
-      "location": "DL, IN / Delhi, IN, ₹1.5M - ₹3M INR",
-      "salary": null,
-      "salary_num": null,
-      "salary_unit": null,
       "age_days": null,
       "age_text": null,
       "type": "experienced",
       "region": "USA",
-      "track": "SWE",
+      "track": "AI",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/120992"
+      "url": "https://www.workatastartup.com/jobs/106944"
     },
     {
       "company": "Aktoria Robotics",
@@ -1015,20 +983,20 @@
       "url": "https://www.workatastartup.com/jobs/118749"
     },
     {
-      "company": "Ooak Data",
-      "position": "Senior DevOps Engineer",
-      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €65 - €95 EUR",
+      "company": "Aktoria Robotics",
+      "position": "Founding Engineer, Founder's Office",
+      "location": "DL, IN / Delhi, IN, ₹1.5M - ₹3M INR",
       "salary": null,
       "salary_num": null,
       "salary_unit": null,
       "age_days": null,
       "age_text": null,
       "type": "experienced",
-      "region": "INTL",
+      "region": "USA",
       "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/123830"
+      "url": "https://www.workatastartup.com/jobs/120992"
     },
     {
       "company": "Ooak Data",
@@ -1045,6 +1013,22 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/120399"
+    },
+    {
+      "company": "Ooak Data",
+      "position": "Data engineer senior",
+      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €65K - €95K EUR",
+      "salary": null,
+      "salary_num": null,
+      "salary_unit": null,
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "INTL",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/99221"
     },
     {
       "company": "COACH",
@@ -1189,6 +1173,38 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/129507"
+    },
+    {
+      "company": "Armature",
+      "position": "Founding Engineer, Applied AI Research",
+      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €60K - €100K EUR",
+      "salary": null,
+      "salary_num": null,
+      "salary_unit": null,
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "INTL",
+      "track": "AI",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/120475"
+    },
+    {
+      "company": "Armature",
+      "position": "Founding Engineer, Product",
+      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €60K - €100K EUR",
+      "salary": null,
+      "salary_num": null,
+      "salary_unit": null,
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "INTL",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/120474"
     }
   ]
 }
