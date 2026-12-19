@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-19T22:59:21",
+  "scanned_at": "2026-12-20T03:06:36",
   "counts": {
     "Wellfound": 60,
     "YC WAA": 29
@@ -776,22 +776,6 @@
     },
     {
       "company": "Mason",
-      "position": "Full Stack Software Engineer",
-      "location": "Seattle, WA",
-      "salary": null,
-      "salary_num": null,
-      "salary_unit": null,
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/30657"
-    },
-    {
-      "company": "Mason",
       "position": "Software Engineer - Backend",
       "location": "Seattle, WA",
       "salary": "$80K - $140K",
@@ -805,6 +789,22 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/13302"
+    },
+    {
+      "company": "Mason",
+      "position": "Full Stack Software Engineer",
+      "location": "Seattle, WA",
+      "salary": null,
+      "salary_num": null,
+      "salary_unit": null,
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/30657"
     },
     {
       "company": "Ironclad",
@@ -936,6 +936,22 @@
     },
     {
       "company": "Neuromorphic",
+      "position": "Robotics Software Engineer (Member of Technical Staff) - San Francisco",
+      "location": "San Francisco, CA",
+      "salary": "$150K - $200K",
+      "salary_num": 150000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/123107"
+    },
+    {
+      "company": "Neuromorphic",
       "position": "Robotics Hardware Intern (Winter, Dec 15th - January 15th)",
       "location": "San Francisco, CA",
       "salary": "$6K - $9K / monthly",
@@ -949,22 +965,6 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/124424"
-    },
-    {
-      "company": "Neuromorphic",
-      "position": "Robotics Hardware Engineer (Member of Technical Staff) - San Francisco",
-      "location": "San Francisco, CA",
-      "salary": "$150K - $200K",
-      "salary_num": 150000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/123108"
     },
     {
       "company": "LATO",
@@ -984,19 +984,19 @@
     },
     {
       "company": "Rational",
-      "position": "Machine Learning Researcher",
+      "position": "Software Engineering Intern",
       "location": "San Francisco, CA, US",
-      "salary": "$150K - $200K",
-      "salary_num": 150000.0,
+      "salary": "$8K - $12K / monthly",
+      "salary_num": 8000.0,
       "salary_unit": "year",
       "age_days": null,
       "age_text": null,
-      "type": "experienced",
+      "type": "intern",
       "region": "USA",
-      "track": "AI",
+      "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/106941"
+      "url": "https://www.workatastartup.com/jobs/106942"
     },
     {
       "company": "Rational",
@@ -1016,6 +1016,22 @@
     },
     {
       "company": "Ooak Data",
+      "position": "Senior Software Engineer",
+      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €65K - €95K EUR",
+      "salary": null,
+      "salary_num": null,
+      "salary_unit": null,
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "INTL",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/99220"
+    },
+    {
+      "company": "Ooak Data",
       "position": "Lead Software Engineer",
       "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €80K - €100K EUR",
       "salary": null,
@@ -1029,22 +1045,6 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/118682"
-    },
-    {
-      "company": "Ooak Data",
-      "position": "Senior Data Engineer",
-      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €65K - €95K EUR",
-      "salary": null,
-      "salary_num": null,
-      "salary_unit": null,
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "INTL",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/99221"
     },
     {
       "company": "COACH",
