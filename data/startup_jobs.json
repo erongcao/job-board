@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-26T09:08:37",
+  "scanned_at": "2026-12-26T17:51:09",
   "counts": {
     "Wellfound": 60,
     "YC WAA": 30
@@ -920,22 +920,6 @@
     },
     {
       "company": "Rational",
-      "position": "Applied AI",
-      "location": "San Francisco, CA, US",
-      "salary": "$120K - $200K",
-      "salary_num": 120000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "AI",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/106944"
-    },
-    {
-      "company": "Rational",
       "position": "Software Engineering Intern",
       "location": "San Francisco, CA, US",
       "salary": "$8K - $12K / monthly",
@@ -951,9 +935,25 @@
       "url": "https://www.workatastartup.com/jobs/106942"
     },
     {
+      "company": "Rational",
+      "position": "Machine Learning Researcher",
+      "location": "San Francisco, CA, US",
+      "salary": "$150K - $200K",
+      "salary_num": 150000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "AI",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/106941"
+    },
+    {
       "company": "Ooak Data",
-      "position": "Senior Data Engineer",
-      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €65K - €95K EUR",
+      "position": "Lead Software Engineer",
+      "location": "Paris, IDF, FR / Paris, Île-de-France, FR, €80K - €100K EUR",
       "salary": null,
       "salary_num": null,
       "salary_unit": null,
@@ -964,7 +964,7 @@
       "track": "SWE",
       "tier": "YC",
       "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/99221"
+      "url": "https://www.workatastartup.com/jobs/118682"
     },
     {
       "company": "Ooak Data",
@@ -1080,22 +1080,6 @@
     },
     {
       "company": "CharacterQuilt",
-      "position": "Member of Technical Staff, Agent Infrastructure and Reliability",
-      "location": "New York, NY, US",
-      "salary": "$165K - $225K",
-      "salary_num": 165000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/100468"
-    },
-    {
-      "company": "CharacterQuilt",
       "position": "Member of Technical Staff, Agent Systems",
       "location": "New York, NY, US",
       "salary": "$165K - $225K",
@@ -1109,6 +1093,22 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/100470"
+    },
+    {
+      "company": "CharacterQuilt",
+      "position": "Member of Technical Staff, Agent Infrastructure and Reliability",
+      "location": "New York, NY, US",
+      "salary": "$165K - $225K",
+      "salary_num": 165000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/100468"
     },
     {
       "company": "Silmaril",
@@ -1160,22 +1160,6 @@
     },
     {
       "company": "Reason",
-      "position": "Member of Technical Staff, Infrastructure",
-      "location": "San Francisco, CA, US",
-      "salary": "$160K - $240K",
-      "salary_num": 160000.0,
-      "salary_unit": "year",
-      "age_days": null,
-      "age_text": null,
-      "type": "experienced",
-      "region": "USA",
-      "track": "SWE",
-      "tier": "YC",
-      "source": "YC WAA",
-      "url": "https://www.workatastartup.com/jobs/124226"
-    },
-    {
-      "company": "Reason",
       "position": "Member of Technical Staff, Evals",
       "location": "San Francisco, CA, US",
       "salary": "$160K - $240K",
@@ -1189,6 +1173,22 @@
       "tier": "YC",
       "source": "YC WAA",
       "url": "https://www.workatastartup.com/jobs/124464"
+    },
+    {
+      "company": "Reason",
+      "position": "Member of Technical Staff, Infrastructure",
+      "location": "San Francisco, CA, US",
+      "salary": "$160K - $240K",
+      "salary_num": 160000.0,
+      "salary_unit": "year",
+      "age_days": null,
+      "age_text": null,
+      "type": "experienced",
+      "region": "USA",
+      "track": "SWE",
+      "tier": "YC",
+      "source": "YC WAA",
+      "url": "https://www.workatastartup.com/jobs/124226"
     }
   ]
 }
